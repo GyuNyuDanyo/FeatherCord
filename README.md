@@ -1,8 +1,10 @@
 # FeatherCord — ゲームや作業に集中するための軽量Discordクライアント
 
-まず最初に以下の開発とは一切関係はありません\n
-https://github.com/OfficiallySp/FeatherCord\n
-↑ログインしたら永久BANされた(´;ω;｀)
+まず最初に以下の開発とは一切関係はありません
+
+https://github.com/OfficiallySp/FeatherCord
+
+ログインしたら永久BANされた(´;ω;｀)
 
 ## FeatherCordとは
 
