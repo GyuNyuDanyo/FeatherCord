@@ -4,7 +4,7 @@
 
 https://github.com/OfficiallySp/FeatherCord
 
-ログインしたら永久BANされた(´;ω;｀)
+↑ ログインしたら永久BANされた(´;ω;｀)
 
 ## FeatherCordとは
 
